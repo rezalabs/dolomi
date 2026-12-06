@@ -1,0 +1,22 @@
+# Rust build output
+/target
+
+# Frontend dependencies and build output
+/web/node_modules
+/web/dist/*
+!/web/dist/.gitkeep
+
+# Local tool state
+.pi/
+
+# Local secrets and credentials. Never commit these; use environment
+# variables or a secret manager instead.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+secrets/

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Dolomi">
+  <rect width="32" height="32" rx="7" fill="#141915" />
+  <rect x="5" y="7" width="2" height="18" rx="1" fill="#7ccf73" />
+  <rect x="10" y="7" width="17" height="3" rx="1.5" fill="#e4eae5" />
+  <rect x="10" y="14.5" width="11" height="3" rx="1.5" fill="#7ccf73" />
+  <rect x="10" y="22" width="14" height="3" rx="1.5" fill="#e4eae5" opacity="0.6" />
+</svg>

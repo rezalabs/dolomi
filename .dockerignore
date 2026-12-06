@@ -1,0 +1,25 @@
+# Build output and dependencies
+target
+web/node_modules
+web/dist
+
+# Repository files the image does not build from
+.git
+.gitattributes
+.github
+.pi
+docs
+AGENTS.md
+CHANGELOG.md
+README.md
+SECURITY.md
+
+# Local secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+secrets
